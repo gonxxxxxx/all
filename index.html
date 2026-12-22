@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gonzalo Llinares — Viajes, marca y diseño</title>
+<meta name="description" content="Portfolio completo de Gonzalo Llinares: fotografía y vídeo de viaje, la marca de ropa GET A LIFE, diseño, 3D y proyectos con IA.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gonzalo Llinares — Viajes, marca y diseño">
+<meta property="og:description" content="Fotografía y vídeo de viaje, la marca de ropa GET A LIFE, diseño, 3D y proyectos con IA.">
+<meta property="og:url" content="https://gonxxxxxx.github.io/all/">
+<meta property="og:image" content="https://gonxxxxxx.github.io/all/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%23121413%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Georgia,serif%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23E8C9A8%27%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Caveat:wght@500;600&family=Manrope:wght@300;400;500;600;700&family=Marcellus&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/all.css?v=1">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body class="cerrado" data-parte="viajes">
+
+<!-- PORTADA -->
+<div id="portada">
+  <video id="v-portada" poster="/viajes/assets/video/viaje2.jpg" muted autoplay loop playsinline preload="auto">
+    <source src="/viajes/assets/video/viaje2-720.mp4?v=202611051600" media="(max-width: 820px)" type="video/mp4">
+    <source src="/viajes/assets/video/viaje2.mp4?v=202611051600" type="video/mp4">
+  </video>
+  <div class="velo"></div>
+  <div class="texto">
+    <h1>Gonzalo Llinares</h1>
+    <div class="acciones">
+      <button class="boton" id="entrar">Entrar</button>
+      <button class="boton" id="sonido" aria-pressed="false">
+        <svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="ondas" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="cruz" d="M16.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>Activar sonido</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<header class="vidrio">
+  <a class="logo" href="#top">Gonzalo Llinares</a>
+  <nav id="nav">
+    <a href="#escapada">Escapada</a><a href="#destinos">Destinos</a><a href="#carrete">Fotos</a>
+    <i aria-hidden="true"></i>
+    <a href="#capas">Diseño</a><a href="#tresde">3D</a><a href="#getalife">Get a Life</a><a href="#clientes">Clientes</a>
+    <i aria-hidden="true"></i>
+    <a href="#lab">IA</a><a href="#cv">CV</a>
+  </nav>
+  <div class="der">
+    <button class="pildora solo-ancho" id="a-portada">Portada</button>
+    <a class="pildora solo-ancho" href="#contacto">Escríbeme</a>
+    <button class="pildora solo-movil" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ESFERA: fotos de viaje y diseños de la marca, juntos -->
+  <section class="hero" id="hero">
+    <div class="escena">
+      <canvas id="esfera" aria-label="Esfera con mis fotos de viaje y mis diseños: arrástrala para girarla y pulsa una pieza para verla en grande"></canvas>
+      <div class="fundido"></div>
+      <div class="pista sc">Arrastra para girar · pulsa una pieza · baja</div>
+      <div class="texto" id="hero-texto">
+        <h2>Gonzalo Llinares</h2>
+        <p><span data-n-fotos>431</span> fotos y 70 diseños, todo hecho por mí</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <div class="manifiesto vidrio" data-rev>
+      <p>Viajo con la cámara encendida y diseño mi propia marca de ropa. Aquí está todo junto: <em>los viajes, la marca, el 3D y las herramientas</em> que construyo con IA.</p>
+      <div class="firma sc">Gonzalo Llinares · ADE + Marketing</div>
+    </div>
+    <div class="puertas" data-rev>
+      <a class="puerta" href="#escapada">
+        <video src="/viajes/assets/video/viaje3.mp4" poster="/viajes/assets/video/viaje3.jpg" muted loop playsinline preload="none" data-vista></video>
+        <span class="dentro"><b>Viajes</b><small>Vídeo, destinos y fotografía</small></span>
+      </a>
+      <a class="puerta marca" href="#capas">
+        <span class="prendas"><img src="/assets/media/mk_casino.png" alt="Chaqueta GET A LIFE de la colección Casino"><img src="/assets/media/mk_holive.png" alt="Sudadera GET A LIFE oliva"></span>
+        <span class="dentro"><b class="wide">GET A LIFE</b><small>Diseño, prendas y 3D</small></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= VIAJES ================= -->
+  <section class="escapada" id="escapada" data-parte="viajes">
+    <div class="escena">
+      <div class="marco" id="marco">
+        <video src="assets/video/escapada-avance.mp4" poster="assets/video/escapada.jpg" muted loop playsinline preload="none" data-vista></video>
+        <div class="sombra"></div>
+      </div>
+      <h3 id="esc-titulo">La última<br>escapada</h3>
+      <div class="ficha" id="esc-ficha">
+        <p>Un viaje en coche de dos: carretera, luces de Navidad y planos que se funden unos con otros.</p>
+        <button class="boton" id="ver-escapada">Ver con sonido · 2:24</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="destinos" data-parte="viajes">
+    <div class="destinos vidrio" data-rev>
+      <div class="foto-d" id="foto-d"><img alt=""></div>
+      <div class="cab-d">
+        <h3>Destinos</h3>
+        <p>Pulsa un sitio para ver sus fotos.</p>
+      </div>
+      <div class="paises" id="paises"></div>
+    </div>
+  </section>
+
+  <section class="bloque" data-parte="viajes">
+    <div class="trailer vidrio" data-rev>
+      <video src="/viajes/assets/video/viaje2-720.mp4?v=202611051600" poster="/viajes/assets/video/viaje2.jpg" muted loop playsinline preload="none" data-vista></video>
+      <div class="dentro">
+        <h3>En movimiento</h3>
+        <p>Un recorrido en vídeo por mis viajes.</p>
+        <div><button class="boton" id="ver-trailer">Ver con sonido</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="carrete" data-parte="viajes">
+    <div class="carrete vidrio" data-rev>
+      <div>
+        <h3><span data-n-fotos>431</span> fotos, una a una</h3>
+        <p>Viajes, calle y gente: Chicago y Míchigan, Berlín, París, Londres, Lisboa, Bruselas… Mientras bajas se van sumando al fondo. Aquí se ven en grande, en un orden distinto cada vez.</p>
+        <div class="fila"><button class="boton" id="ver-carrete">Ver el carrete</button><a class="boton suave" href="https://vsco.co/gonzalo-llm" target="_blank" rel="noopener">VSCO ↗</a></div>
+      </div>
+      <div class="mosaico" id="mosaico"></div>
+    </div>
+  </section>
+
+  <!-- ================= MARCA Y DISEÑO ================= -->
+  <section class="paso" data-parte="marca">
+    <h2 data-rev>Y cuando vuelvo,<br><span class="wide">diseño.</span></h2>
+  </section>
+
+  <section class="capas" id="capas" data-parte="marca">
+    <div class="escena">
+      <div class="lienzo vidrio claro"><span class="paso-n" id="steplabel">Capa 1</span><div class="stack" id="stack"></div></div>
+      <div class="ficha-c vidrio">
+        <p class="nota">Así nace un diseño: baja para montarlo</p>
+        <h3 id="dname"></h3>
+        <p class="nota" id="dmeta"></p>
+        <div class="cuenta"><b id="cur">01</b>/<span id="tot">06</span></div>
+        <p id="ddesc"></p>
+        <div class="barra-p"><span id="bar"></span></div>
+        <div class="pick" id="pick"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="archivo" data-parte="marca">
+    <div class="titulo-s" data-rev><h3>El archivo</h3><p><span id="archivo-n">70</span> diseños, solo la última versión de cada uno. Pulsa cualquiera para verlo en grande.</p></div>
+    <div class="archivo-c vidrio claro" id="carrusel" data-rev></div>
+  </section>
+
+  <section class="bloque" id="tresde" data-parte="marca">
+    <div class="titulo-s" data-rev><h3>En 3D</h3><p>Tres logos modelados en Illustrator y Blender. Arrástralos y cámbiales el material.</p></div>
+    <div class="visor3d vidrio" id="viewer" data-rev>
+      <div class="foco"></div>
+      <div class="cargando" id="loading">Cargando modelo…</div>
+      <div class="info3d"><h4 id="m3name"></h4><p class="nota" id="m3meta"></p><p id="m3desc"></p></div>
+      <div class="hud"><div class="pick" id="pick3d"></div><div class="pick" id="pickmat"></div></div>
+    </div>
+  </section>
+
+  <section class="bloque" id="getalife" data-parte="marca">
+    <div class="marca-head vidrio" data-rev>
+      <h3 class="wm">GET A LIFE</h3>
+      <div class="lema">only for a few.</div>
+      <div class="stats">
+        <div><b>2020</b><span>el año en que nació la marca</span></div>
+        <div><b id="n-dis">70</b><span>diseños definitivos en Illustrator</span></div>
+        <div><b>14</b><span>prendas en mockup: chaquetas, sudaderas y gorra</span></div>
+        <div><b>3</b><span>logos modelados en 3D</span></div>
+      </div>
+    </div>
+    <div class="brand" data-rev>
+      <div class="tv vidrio" id="tv">
+        <div class="screen">
+          <canvas id="tvcv" aria-label="Archivo de diseños GET A LIFE en una tele VHS"></canvas>
+          <div class="osd mid" id="tvtrack">TRACKING</div>
+          <div class="osd tl">PLAY ▶</div><div class="osd tr" id="tvch">CH 01</div>
+          <div class="osd bl" id="tvlabel">GETALIFE.ARCHIVE</div><div class="osd br" id="tvtime">SP 00:00:00</div>
+        </div>
+        <div class="controls"><button class="mini" id="tvprev">◀ CH</button><span id="tvcount">001 / 070</span><button class="mini" id="tvnext">CH ▶</button></div>
+      </div>
+      <div class="statement vidrio">
+        <p><em>GET A LIFE</em> es mi marca de ropa. La creé en 2020 y la diseño de principio a fin: logos, gráficos, mockups, colecciones y piezas en 3D.</p>
+        <div class="chips"><span>Clubs</span><span>Casino &amp; Roulette</span><span>Angels</span><span>Logo árabe</span><span>Bass Pro</span><span>Baby Girl</span><span>Racing Team</span></div>
+        <a class="boton lleno" href="https://instagram.com/getalife.plz" target="_blank" rel="noopener">@getalife.plz ↗</a>
+      </div>
+    </div>
+    <div class="years vidrio" data-rev>
+      <div class="pick" id="tabs"></div>
+      <div class="panel">
+        <div><h4 id="y-anio"></h4><p id="y-txt"></p></div>
+        <div class="thumbs" id="y-thumbs"></div>
+      </div>
+    </div>
+    <div class="subhead" data-rev><h4>En prenda</h4><div class="pick" id="filtros"></div></div>
+    <div class="rail" id="rail" data-rev></div>
+  </section>
+
+  <section class="bloque" id="clientes" data-parte="marca">
+    <div class="titulo-s" data-rev><h3>Para clientes</h3></div>
+    <div class="clients">
+      <div class="client vidrio" data-rev>
+        <div class="img vidrio claro"><img class="a" loading="lazy" src="/assets/media/c_zona_logo.png" alt="Logo de La Zona"><img class="b cover" loading="lazy" src="/assets/media/d_zona.jpg" alt="Camiseta de La Zona"></div>
+        <h4>La Zona</h4><p class="nota">Eventos · Gandía · 2026</p>
+        <p>Camisetas para sus eventos, con el logo de la copa de cóctel.</p>
+      </div>
+      <div class="client vidrio" data-rev>
+        <div class="img vidrio claro"><img class="a" loading="lazy" src="/assets/media/c_button_poster.jpg" alt="Póster Button x Sneaker Lane"><img class="b cover" loading="lazy" src="/assets/media/c_button_tee.jpg" alt="Camiseta de Button"></div>
+        <h4>Button</h4><p class="nota">Mobiliario · 2024</p>
+        <p>Camisetas y un póster con Sneaker Lane.</p>
+      </div>
+      <div class="client vidrio" data-rev>
+        <div class="img vidrio claro"><img class="a" loading="lazy" src="/assets/media/d_coast.png" alt="Diseño para Coast Cloth"><img class="b" loading="lazy" src="/assets/media/d_coast2.png" alt="Otro diseño para Coast Cloth"></div>
+        <h4>Coast Cloth</h4><p class="nota">Ropa · 2024</p>
+        <p>Diseños para la marca de ropa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= IA, CV Y CONTACTO ================= -->
+  <section class="bloque" id="lab" data-parte="marca">
+    <div class="titulo-s" data-rev><h3>Lo que construyo con IA</h3></div>
+    <div class="rows vidrio" data-rev>
+      <a class="row" href="/lab/supvisions.html" target="_blank"><h4>Supvisions</h4><div><p>Visualizador para raves en un solo archivo HTML. Escucha la música, detecta el tempo, el bombo y los drops, y genera visuales en directo.</p><p class="live">Pruébalo en directo ↗</p></div></a>
+      <div class="row"><h4>Canal automático</h4><div><p>Un canal de YouTube de filosofía en castellano que publica un vídeo de más de 40 minutos al día. Investiga, escribe el guion, lo narra con voz sintética y monta el vídeo solo.</p></div></div>
+      <div class="row"><h4>Trading terminal</h4><div><p>Seis bots de inversión con dinero ficticio y una cuenta que vota por mayoría. Mezclan reglas cuantitativas con un modelo de IA local, y las estrategias están probadas con 4 años de datos.</p></div></div>
+      <div class="row"><h4>JobBot</h4><div><p>Mi buscador de empleo: lee ofertas de decenas de portales, las puntúa con mi CV, prepara las cartas y me deja aprobar cada envío.</p></div></div>
+    </div>
+  </section>
+
+  <section class="bloque" id="cv" data-parte="viajes">
+    <div class="titulo-s" data-rev><h3>Mi CV</h3></div>
+    <div class="ventana vidrio" data-rev>
+      <div class="barra">
+        <span class="puntos"><i></i><i></i><i></i></span>
+        <span class="nombre-archivo">Gonzalo_Llinares_CV.pdf</span>
+        <span class="descargas"><a href="assets/cv/CV_ES_MARKETING.pdf" download>PDF ES ↓</a><a class="sec" href="assets/cv/CV_EN_MARKETING.pdf" download>PDF EN ↓</a></span>
+      </div>
+      <div class="cv">
+        <div class="cab">
+          <div>
+            <h4 class="nombre">Gonzalo Llinares Millet</h4>
+            <div class="titular">Marketing · Marca, e-commerce y contenido · ADE + Marketing</div>
+            <div class="contacto">
+              <span>Madrid · Valencia</span>
+              <span><a href="mailto:gonzalo.llm01@gmail.com">gonzalo.llm01@gmail.com</a></span>
+              <span><a href="tel:+34672402496">+34 672 40 24 96</a></span>
+              <span><a href="https://www.linkedin.com/in/gonzalo-llinares-2a94a626a" target="_blank" rel="noopener">LinkedIn</a></span>
+            </div>
+          </div>
+          <img class="retrato" loading="lazy" src="/viajes/assets/img/foto.jpg" alt="Gonzalo Llinares">
+        </div>
+        <div class="principal">
+          <section>
+            <h5>Perfil</h5>
+            <p>Graduado en ADE + Marketing que lleva el marketing a la práctica: <b>2.º puesto en la European Markstrat</b> (simulación de estrategia de marketing) y creación de una marca de moda con un equipo internacional en el programa BrandY. Manejo Shopify, WooCommerce, Photoshop, Illustrator y Premiere Pro, y automatizo contenido con IA: con Claude Code he creado un canal de YouTube que publica un vídeo al día solo. Vengo de trabajar en gestión comercial en Moll Motor (180 vehículos/mes, 14 marcas).</p>
+          </section>
+          <section>
+            <h5>Experiencia</h5>
+            <div class="puesto">
+              <div class="linea"><strong>Técnico en Gestión Comercial y Ventas</strong><span class="fecha">Oct 2025 – Nov 2026</span></div>
+              <div class="empresa">Moll Motor S.L.</div>
+              <ul>
+                <li>Gestión comercial y administrativa de una media de <b>180 vehículos/mes</b> de <b>14 marcas</b>, desde la compra a marca hasta la matriculación.</li>
+                <li>Coordinación con los directores de venta de cada marca para cumplir objetivos mensuales, rappels y primas.</li>
+                <li>Revisión de márgenes y elaboración del informe BM para las marcas.</li>
+                <li>Colaboración con el equipo de ingeniería para integrar IA en los procesos, aportando el conocimiento del flujo comercial.</li>
+                <li>Atención al cliente: gestión y resolución de llamadas.</li>
+              </ul>
+            </div>
+            <div class="puesto">
+              <div class="linea"><strong>Prácticas de agente comercial</strong><span class="fecha">Jul – Sep 2023</span></div>
+              <div class="empresa">Locatec S.L.</div>
+              <ul>
+                <li>Visitas a clientes y análisis de zonas con clientes potenciales.</li>
+                <li>Captación de nuevos clientes y elaboración de propuestas comerciales.</li>
+                <li>Creación de la base de datos de clientes visitados y captados.</li>
+              </ul>
+            </div>
+            <div class="puesto">
+              <div class="linea"><strong>Asistente de logística y almacén</strong><span class="fecha">Veranos 2020 y 2022</span></div>
+              <div class="empresa">Tecatel S.L.</div>
+              <ul><li>Preparación de pedidos, registro de entradas, gestión y recolocación de stock y devoluciones (RMA).</li></ul>
+            </div>
+          </section>
+          <section>
+            <h5>Proyectos</h5>
+            <div class="proyecto"><strong>GET A LIFE</strong> <em>· marca de ropa propia, desde 2020</em><p>Diseño de principio a fin: logos, gráficos, mockups, colecciones y piezas en 3D.</p></div>
+            <div class="proyecto"><strong>Tienda online Bella Alegría</strong> <em>· e-commerce propio, 2026</em><p>Tienda Shopify de ropa de estar en casa y textil de hogar para España y la UE, montada y optimizada con IA.</p></div>
+            <div class="proyecto"><strong>Canal de YouTube automático</strong> <em>· proyecto personal, 2026</em><p>Investiga temas, escribe guiones originales, los narra con voz sintética y monta vídeos largos de filosofía en castellano. Publica un vídeo nuevo cada día.</p></div>
+          </section>
+        </div>
+        <aside class="lateral">
+          <section>
+            <h5>Habilidades</h5>
+            <div class="etq">Marketing</div>
+            <p class="hab"><span>Estrategia de marketing</span><span>Gestión de marca</span><span>E-commerce</span><span>Contenido y vídeo</span><span>Análisis de zonas y clientes</span><span>Automatización con IA</span></p>
+            <div class="etq">Herramientas</div>
+            <p class="hab"><span>Shopify</span><span>WooCommerce</span><span>Photoshop</span><span>Illustrator</span><span>Premiere Pro</span><span>Blender</span><span>Excel</span><span>Word</span><span>PowerPoint</span><span>Outlook</span><span>Claude Code / GPT</span><span>Quiter Auto (DMS)</span></p>
+            <div class="etq">Competencias</div>
+            <p class="hab"><span>Creatividad</span><span>Comunicación</span><span>Constancia</span><span>Resolución de problemas</span></p>
+          </section>
+          <section>
+            <h5>Idiomas y carnet</h5>
+            <div class="idioma"><span>Castellano y valenciano</span><span>Nativo</span></div>
+            <div class="idioma"><span>Inglés</span><span>C1 (TOEFL)</span></div>
+            <div class="idioma"><span>Carnet de conducir</span><span>B</span></div>
+          </section>
+          <section>
+            <h5>Formación</h5>
+            <div class="item"><strong>ADE + Marketing</strong><span>Universidad CEU Cardenal Herrera · 2019 – 2024</span></div>
+            <div class="item"><strong>Año de bachillerato en EE. UU.</strong><span>Spring Lake High School · 2017 – 2018</span></div>
+          </section>
+          <section>
+            <h5>Logros</h5>
+            <div class="item"><strong>2.º puesto, European Markstrat</strong><span>Simulación de estrategia de marketing · Bucarest · 2024</span></div>
+            <div class="item"><strong>BrandY (Erasmus+)</strong><span>Creación de una marca de moda en un equipo internacional · Brujas · 2023</span></div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="contacto" data-parte="viajes">
+    <div class="contacto-f vidrio" data-rev>
+      <h3>¿Hablamos?</h3>
+      <p>Si tienes una marca, un viaje o una idea que necesita verse bien, escríbeme.</p>
+      <a class="boton lleno" href="mailto:gonzalo.llm01@gmail.com">gonzalo.llm01@gmail.com</a>
+      <div class="enlaces">
+        <a href="tel:+34672402496">+34 672 40 24 96</a>
+        <a href="https://www.linkedin.com/in/gonzalo-llinares-2a94a626a" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://instagram.com/gonzalo.llm" target="_blank" rel="noopener">@gonzalo.llm ↗</a>
+        <a href="https://instagram.com/getalife.plz" target="_blank" rel="noopener">@getalife.plz ↗</a>
+        <a href="https://vsco.co/gonzalo-llm" target="_blank" rel="noopener">VSCO ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Fotos, vídeos, diseños y 3D: Gonzalo Llinares · 2026</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Visor">
+  <button class="cerrar" id="lbx">Cerrar ✕</button>
+  <button class="nav prev" id="lbp" aria-label="Anterior">‹</button>
+  <div id="lbmedia"></div>
+  <button class="nav next" id="lbn" aria-label="Siguiente">›</button>
+  <span class="cnt" id="lbc"></span>
+</div>
+
+<script src="assets/js/all.js?v=1"></script>
+<script src="assets/js/marca.js?v=1"></script>
+<script type="module" src="assets/js/esfera.js?v=1"></script>
+<script type="module" src="assets/js/modelos.js?v=1"></script>
+</body>
+</html>
